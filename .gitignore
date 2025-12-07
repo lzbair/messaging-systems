@@ -1,0 +1,5 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore Pulsar data dir
+apache-pulsar/pulsar-cluster/data/
